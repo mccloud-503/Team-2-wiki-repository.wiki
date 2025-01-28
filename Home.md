@@ -5,6 +5,6 @@ Table of Contents
 * [ Clarissa's Wiki](https://github.com/mccloud-503/The-Evolution-of-Windows/wiki/Clarissa's-Wiki)
 * [ Clayton's Wiki](https://github.com/mccloud-503/The-Evolution-of-Windows/wiki/Clayton's-Wiki)
 * [ Daniel's Wiki](https://github.com/mccloud-503/The-Evolution-of-Windows/wiki/Daniel's-Wiki)
-* [Md](https://github.com/mccloud-503/The-Evolution-of-Windows/wiki/Md%E2%80%90Shezanul-Haque-Wiki)
+* [Md-Shezanul Haque's Wiki](https://github.com/mccloud-503/The-Evolution-of-Windows/wiki/Md%E2%80%90Shezanul-Haque-Wiki)
 
 
