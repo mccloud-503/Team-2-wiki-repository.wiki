@@ -1,6 +1,5 @@
-Daniel's Wiki - Weak Passwords and Credential Stuffing
-
 Weak Passwords and Credential Stuffing
+
 Introduction
 In today's digital world, weak passwords and the practice of reusing them across multiple accounts pose significant security risks. Cybercriminals exploit these vulnerabilities through a method known as credential stuffing, where they use stolen login credentials from one breach to gain access to other accounts. This type of attack is alarmingly effective due to the widespread use of weak or repeated passwords.
 
