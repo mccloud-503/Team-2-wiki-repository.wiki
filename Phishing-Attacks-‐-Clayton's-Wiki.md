@@ -1,6 +1,4 @@
-Ways Our Online Data Can Be Compromised, And How To Minimize The Damage
-
- Phishing Attacks
+Phishing Attacks
 
 How it happens: 
 
