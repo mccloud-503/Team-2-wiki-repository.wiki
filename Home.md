@@ -4,7 +4,7 @@
 
 **Table of Contents**
 
-* [Intro to Data Breaches](https://github.com/mccloud-503/The-Evolution-of-Windows/wiki/Clarissa's-Wiki)
+* [Intro to Data Breaches](https://github.com/mccloud-503/Team-2-wiki-repository/wiki/INTRO-TO-DATA-BREACHES)
 This page covers how your data can be compromised due to data breaches and how to minimize damage.
 * [Phishing Attacks](https://github.com/mccloud-503/Team-2-wiki-repository/wiki/Phishing-Attacks)
 This page explains how phishing attacks trick you into revealing sensitive information and what you can do to minimize damage. 
