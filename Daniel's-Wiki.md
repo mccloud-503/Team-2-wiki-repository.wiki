@@ -1,4 +1,4 @@
-Daniel's Wiki
+Daniel's Wiki - Weak Passwords and Credential Stuffing
 
 Weak Passwords and Credential Stuffing
 Introduction
